@@ -12,7 +12,7 @@ The question that I've decided to focus on looking into for this project is:
 
 I think that this question is personally interesting to me, as I love music, and am quite interested in the details as to why a certain artist or genre might have more popularity. For a more widespread interest, I think that one should be interested in this question, as it could be used by people who want to get into making music. This information could point a person to what genre or what elements they might want to include in their own music, or potentially a label to see what they might want to focus on using with their artists.
 
-In order to research and look into this question, I will first describe the different datapoints in this dataset. In the artists csv file, there are 1162095 rows, and 5 columns. In the music_tracks csv file, there are 114000 rows, and 22 columns.
+In order to research and look into this question, I will first describe the different datapoints in this dataset. In the artists csv file, there are 1162095 rows, and 5 columns. In the music_tracks csv file, there are 114000 rows, and 22 columns. The names of columns that are relevant to my question include popularity in both csv files, genres in the artists csv, and the variety of different audio features, such as explicit, danceability, valience, tempo, and key.
 
 
 # Instructions for step 1 section on site:
