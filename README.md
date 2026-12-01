@@ -19,3 +19,9 @@ Those columns that I've chosen all represent different things, explicit is wheth
 Now, I'll move onto analyzing the dataset
 
 ## Exploratory Data Analysis and Data Cleaning
+
+In order to utilize these csv files in order to properly answer the question, I first cleaned the data.
+
+#### Steps I took to clean the data
+
+I loaded the csv files, and wanted to combine them both into one, so further analysis would be easier. The first thing I noted were the popularity columns in both files. I renamed them in order to give them more explicit column names, but also as a way to make merging simpler.
