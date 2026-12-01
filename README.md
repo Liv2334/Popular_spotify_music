@@ -22,6 +22,10 @@ Now, I'll move onto analyzing the dataset
 
 In order to utilize these csv files in order to properly answer the question, I first cleaned the data.
 
-#### Steps I took to clean the data
+### Steps I took to clean the data
 
-I loaded the csv files, and wanted to combine them both into one, so further analysis would be easier. The first thing I noted were the popularity columns in both files. I renamed them in order to give them more explicit column names, but also as a way to make merging simpler.
+I loaded the csv files, and wanted to combine them both into one, so further analysis would be easier. The first thing I noted were the popularity columns in both files. I renamed them in order to give them more explicit column names, but also as a way to make merging simpler. For the artists dataframe I renamed it artist_popularity, and for the music_tracks csv I renamed it track_popularity. Then I change the name of the "name" column in the artists dataframe, so it will match the music_tracks dataframe. So, name became artists. After, I noticed that the music_tracks had a column called Unnamed: 0, so I dropped that.
+
+I then wanted to look for missing values in the two dataframes. I learned that the music_tracks dataframe has 4 columns with missing values, and the artists has 2. Now I had to clean the two dataframes before i could merge.
+
+As I was going to merge on artist, I had to get rid of the missing rows that had no artist name in both of the dataframes. So, I dropped those as well. I then dropped the missing follower rows too. Looking at the final column with substantial missing values, it's the tempo column. As there are 22114 missing tempo values, I will not drop these as they could have a large impact on the data, by getting rid of so many artists. It could change the overall averages, and I think it would be best to keep them, despite them being missing.
