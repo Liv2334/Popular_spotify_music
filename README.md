@@ -119,6 +119,8 @@ Now, I'll move onto my next part.
 
 ## Assessment of Missingness
 
-I'll begin with NMAR analysis
+I'll begin with NMAR analysis of the new, cleaned dataframe.
 
 ### NMAR Analysis
+
+In this dataset, in the new cleaned dataframe, there are five columns with missing values, tempo, id, followers, genres, and artist_popularity. I know from checking the missing values in my data cleaning section, that before I merged, that this had the potential to occur due to artists not necessarily finding a match from the artists dataframe to the music_tracks dataframe. These columns having missing values is due to merging. The column that did have missing values before and after the merge, is tempo. Tempo is the only column in the dataframe that could be NMAR. I am not positive if it 
