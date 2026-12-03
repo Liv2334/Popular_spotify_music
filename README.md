@@ -48,3 +48,5 @@ Here are the first five rows of the final cleaned and merged dataframe that will
 Now, I will move on to a univariate analysis.
 
 ### Univariate analysis
+
+I wanted to look at the distribution of different columns in the above dataframe, and so have created a plot.
