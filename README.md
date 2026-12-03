@@ -102,4 +102,13 @@ I will now move onto interesting aggregates.
 
 ### Interesting Aggregates
 
-I will be choosing columns, and analyzing he results.
+I will be choosing columns to make a pivot table that will help me better understand the data, and I will analyze the results.
+
+<iframe
+  src="assets/multi_val.html"
+  width="800"
+  height="600"
+  frameborder="0"
+></iframe>
+
+This pivot table 
