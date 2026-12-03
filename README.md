@@ -50,3 +50,15 @@ Now, I will move on to a univariate analysis.
 ### Univariate analysis
 
 I wanted to look at the distribution of different columns in the above dataframe, and so have created a plot.
+
+<iframe
+  src="assets/tempo_popularity.html"
+  width="800"
+  height="600"
+  frameborder="0"
+></iframe>
+
+This plot shows the tempo of tracks by average artist popularity. In this histogram, one can see that there's one bar hen it drops off, then the graph appears to have a bit of an upward curve, then stays quite consistent with the height of the bars, until the tempo range of 205-215. This is a quite fast song at that tempo, so I'd assume that people enjoy fast music.
+
+This next plot shows the tempo by average danceability.
+
