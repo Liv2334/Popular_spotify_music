@@ -70,3 +70,7 @@ This next plot shows the tempo by average danceability.
 ></iframe>
 
 This plot shows the tempo of a song by average danceability. I decided to create this plot due to the last one making me think that maybe the faster a song is, the more danceable it is. From this graph we can see my thought was incorrect, the most danceable is at about a tempo of 115-125 beats per minute. Danceability of a song actually decreases with the tempo getting faster and faster. But, slow songs are also quite danceable as seen from the graph.
+
+Now, I will move onto a bivariate analysis
+
+### Bivariate analysis
