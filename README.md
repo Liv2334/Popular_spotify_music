@@ -123,4 +123,9 @@ I'll begin with NMAR analysis of the new, cleaned dataframe.
 
 ### NMAR Analysis
 
-In this dataset, in the new cleaned dataframe, there are five columns with missing values, tempo, id, followers, genres, and artist_popularity. I know from checking the missing values in my data cleaning section, that before I merged, that this had the potential to occur due to artists not necessarily finding a match from the artists dataframe to the music_tracks dataframe. These columns having missing values is due to merging. The column that did have missing values before and after the merge, is tempo. Tempo is the only column in the dataframe that could be NMAR. I am not positive if it 
+In this dataset, in the new cleaned dataframe, there are five columns with missing values, tempo, id, followers, genres, and artist_popularity. I know from checking the missing values in my data cleaning section, that before I merged, that this had the potential to occur due to artists not necessarily finding a match from the artists dataframe to the music_tracks dataframe. These columns having missing values is due to merging. The column that did have missing values before and after the merge, is tempo. Tempo is the only column in the dataframe that could be NMAR. I am not positive if it is, but one case for it to potentially be NMAR is if certain songs have funky beats or rhythms, then the software used to measure song tempo might not have been able to assign a specific tempo. Especially if the beat was changing rapidly, that could be a case for it being NMAR. But, it could have also been a glitch in the collection method of the specific tempo function, and the audio might have been odd, causing the data to be missing. In order to more confidently determine if values in the tempo column are NMAR, then for additional data I would want to have is information about the genres of the missing tempos, and the system used to capture this data, in order to potentially see if the missing data is MAR. As of right now with the information I have, I can't assign it NMAR.
+
+Next, I'll look at missingness dependency.
+
+### Missingness Dependency
+
