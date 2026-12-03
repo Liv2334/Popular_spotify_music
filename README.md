@@ -111,4 +111,14 @@ I will be choosing columns to make a pivot table that will help me better unders
   frameborder="0"
 ></iframe>
 
-This pivot table 
+This pivot table is showing the average of different audio features such as explicitness, and danceability across all genres, and average artist popularity for the genre. Where there are NaN values, this means that there's no information about a specific feature for a given genre so that the average couldn't be calculated for that feature.
+
+I decided to do this as a pivot table as I feel as though it would give me more information about my overall question. I'm interested in looking at the correlation of different audio features and artist popularity, in relation to genres. I thought that creating a pivot table, look by genre, and getting the average artist popularity would be helpful, and allow me to better understand the data. In my jupyter notebook, I sorted the values by each of the different audio features, and artist popularity to get a deeper understanding of what genres of music might contribute to popularity in different ways. For instance, in some genres, such as white noise, the average values across all columns are low, while artist popularity sits at about 54.27. This points to the genre that an artist makes music in, might contribute to them having more or less popularity, but I need to do more analysis to say definitively. This example is also interesting, as it might mean that we can't predict the popularity of an artist in a genre based off of audio features, but more analysis is needed.
+
+Now, I'll move onto my next part.
+
+## Assessment of Missingness
+
+I'll begin with NMAR analysis
+
+### NMAR Analysis
