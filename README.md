@@ -173,4 +173,13 @@ Now, onto framing a prediction problem
 
 ## Framing a Prediction Problem
 
+For this project, I've come up with a prediction problem, and decided on what type of analysis I will be doing. I will be using a linear regression model to work at predicting the popularity of a track by using different audio features. 
+
+My baseline model to look into my hypothesis further is a linear regression model. This model will be looking at the popularity of a track, and look at different features such as explicit, danceability, valence, tempo, and key to predict track popularity. To improve the model, I'm going to add more features, such as genre, to see if the model becomes better at predicting popularity. This is linear regression as track popularity is any number between 0-100. I chose to use track popularity, as I believe it relates the most to my overall question of looking into the impact of different audio features on popularity, this time on track popularity. The metric I'm going to use to evaluate my model is mean absolute error, MAE, to minimize empirical risk. I chose MAE, as with this dataset I'm predicting numbers within the range of 0-100, and so with using MAE, I'll know how far my models predictions are from the actual track popularity scores on average.
+
+For information I have at the time of prediction, I have access to all of the different audio features, and genre but I won't know things like the track popularity as that's what I'm trying to predict.
+
+Now, I'll go onto beginning training a model.
+
+## Baseline Model
 
