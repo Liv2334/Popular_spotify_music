@@ -160,3 +160,17 @@ In the above graph, one can see mode being a roughly normal distribution. As I s
 Now let's move onto hypothesis testing.
 
 ## Hypothesis Testing
+
+For my hypothesis test, I will be testing for the following hypotheses:
+##### Null Hypothesis: There is no statistical difference for the popularity of a track, comparing genres.
+##### Alternative Hypothesis: There is a statistical difference for the popularity of a track, comparing genres.
+
+For my test statistic and significance level, I chose to use the difference between the largest average track popularity by genres, and the smallest for the test statistic, and 0.05 for the significance level. After performing a permutation test, I had the resulting p value of 0.0.
+
+I chose to use track_genre and popularity as that would most directly help me in understanding my hypotheses. I was able to use these, to see the difference between the largest average track popularity by genre and smallest which was outputted as np.float64(57.073). I thought that by using a permutation test, that the difference would allow me to get a probable answer to my hypotheses. I chose 0.05 as it's the standard significance level, and it would be helpful in allowing me to know if my permutation test gave me probable results. I did a permutation test with 1000 runs, and I ended up with a p value of 0.0. Comparing the p value of 0.0 to the significance level, I can reject the null hypothesis, and know that the more probable one is that there is a statistical difference for the popularity of a track, comparing genres due to the p value.
+
+Now, onto framing a prediction problem
+
+## Framing a Prediction Problem
+
+
