@@ -129,4 +129,34 @@ Next, I'll look at missingness dependency.
 
 ### Missingness Dependency
 
-For 
+For choosing a column to better understand its missingness, the one that popped out was tempo column, with as previously stated, 22114 missing values. For all columns in music_tracks that were missing values, there was also 1 missing value in the artists row, 1 in album_name, and 1 in track_name. Before I began to attempt to better understand the tempo column missing values, I looked at the row with the missing values for artists, album_name, and track_name. I saw that those all belonged to the same row. As I saw that, I wrote this down in my juptyr notebook, as I was assessing its missingness.
+
+I can see from checking the missing row for each, artists, album_name, and track_name that they're all missing values in the same row. As it's only one row having these errors, I'm unable to definitively determine the specific type of missingness for them, but if I had to guess, I would say the values are probably MCAR. The reason they're gone might be a data collection glitch for that one row. But, I would need furthur information about the collection process to say for certain.
+
+Now, moving onto my analysis of tempo. I performed many different permutation, and TVD tests, in order to try and see if the tempo column was dependent on different columns. I got a p value of 0.0 for every column I tried, which included danceability, track_genre, explicit, time_signature, key, energy, release date, valence, duration_ms, loudness, and speechiess. This shows that tempo is dependent on different columns.
+
+The plot below shows the distribution of the permutation test for danceability, where I got a p value of 0.0.
+
+<iframe
+  src="assets/perm_dance.html"
+  width="800"
+  height="600"
+  frameborder="0"
+></iframe>
+
+This graph shows that there is some dependency on danceability for the missing values in tempo.
+
+But, when I performed a permutation test on mode, I got a p value of 1.0, which potentially means that there is no relation with missing values in tempo, and mode.
+
+<iframe
+  src="assets/perm_mode.html"
+  width="800"
+  height="600"
+  frameborder="0"
+></iframe>
+
+In the above graph, one can see mode being a roughly normal distribution. As I stated in my notebook, for tempo, as we can see, the missingness seems like it depends on other columns in the dataset, which points to it being MAR. But with mode having a p value of 1.0, this gives some uncertainty to the dependentness on all the columns. From all of the tests, I can't say definitively that missingness doesn't depend on the other values, making it potentially not NMAR but it still could be. I can't say it's not dependent, but the analysis points to it being MAR, with the sheer amount of different columns whose p values I got 0.0 for, but mode having a p value of one, does give some uncertainty, due to the unrelatedness.
+
+Now let's move onto hypothesis testing.
+
+## Hypothesis Testing
