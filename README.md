@@ -115,6 +115,8 @@ This pivot table is showing the average of different audio features such as expl
 
 I decided to do this as a pivot table as I feel as though it would give me more information about my overall question. I'm interested in looking at the correlation of different audio features and artist popularity, in relation to genres. I thought that creating a pivot table, look by genre, and getting the average artist popularity would be helpful, and allow me to better understand the data. In my jupyter notebook, I sorted the values by each of the different audio features, and artist popularity to get a deeper understanding of what genres of music might contribute to popularity in different ways. For instance, in some genres, such as white noise, the average values across all columns are low, while artist popularity sits at about 54.27. This points to the genre that an artist makes music in, might contribute to them having more or less popularity, but I need to do more analysis to say definitively. This example is also interesting, as it might mean that we can't predict the popularity of an artist in a genre based off of audio features, but more analysis is needed.
 
+I also exploded genres for this so that I could group by genre properly.
+
 Now, I'll move onto my next part.
 
 ## Assessment of Missingness
@@ -179,7 +181,14 @@ My baseline model to look into my hypothesis further is a linear regression mode
 
 For information I have at the time of prediction, I have access to all of the different audio features, and genre but I won't know things like the track popularity as that's what I'm trying to predict.
 
+For the 5 genres that I'll choose for this model, I will be using opera, reggae, pop, sad, and minimal-techno.
+
 Now, I'll go onto beginning training a model.
 
 ## Baseline Model
 
+I chose to use a linear regression model. For the features in my model, I used explicit, and danceability. Explicit is a nominal feature as the value is either True or False. Danceability is a quantitative feature as a given value could be any number between 0 and 1. Neither is ordinal.
+
+For the encodings, I used OneHotEncoder(), on explicit, and ColumnTransformer() in order to be able to use pipeline. I did not change danceability at all and passed over it. I have achieved an MAE of np.float64(21.701533667958266). As of right now, my MAE is not very close to 0 at all, being closer to 0 would mean that my model is more accurate. As it's further away, this means that my model doesn't calculate the predicted values the best as of right now with a mean absolute error of about 21.7. The model needs some work to get the MAE as close as possible to 0, as that would mean that my model is good, and is much closer to the original data, and good a predicting track popularity.
+
+## Final Model
