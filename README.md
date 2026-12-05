@@ -205,3 +205,6 @@ Now, I'll move to an analysis of fairness
 For this section, I chose to use the genre of opera for my group x, and minimal-techno for my group y. My evaluation metric I chose is RMSE. My null hypothesis is the model is fair, and the RMSE is the same for opera and minimal-techno. My alternative hypothesis is the model is not fair, the RMSE is higher for opera than minimal-techno. My test statistic was the difference between opera RMSE and minimal-techno, with my chosen significance level being 0.05.
 
 From my test, my resulting p value is 1.0, and as it's larger than 0.05, I fail to reject the null hypothesis. I cannot say for certain that the model is fair, and the RMSE is the same for opera and minimal-techno.
+
+### Short Summary of Project
+This project analyzes the Spotify dataset and attempts to get a deeper understanding of the data presented, specifically looking at popularity across the different sections. Thank you so much for reading.
