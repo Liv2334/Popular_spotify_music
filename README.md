@@ -147,6 +147,7 @@ The plot below shows the distribution of the permutation test for danceability, 
 ></iframe>
 
 This graph shows that there is some dependency on danceability for the missing values in tempo.
+Unfortunately, this graph only displays right sometimes, I'm not sure why, I've tried to fix its display multiple times, so a disclaimer in case it's showing the same graph as below.
 
 But, when I performed a permutation test on mode, I got a p value of 1.0, which potentially means that there is no relation with missing values in tempo, and mode.
 
